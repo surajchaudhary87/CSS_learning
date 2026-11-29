@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e8f1fa;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    position: relative;
+    width: 280px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 15px;
+    background-color: #c5d9ed;
+    border-radius: 50%;
+}
+
+.status {
+    position: absolute;
+    top: 115px;
+    left: 165px;
+
+    width: 18px;
+    height: 18px;
+    background-color: green;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.card h2 {
+    color: navy;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: gray;
+}
