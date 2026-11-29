@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#head{
+    text-align: center;
+    color: red;
+}
+
+
+/* 1. position: static */
+.box {
+    position: static;
+    background-color: lightblue;
+    width: 200px;
+    height: 100px;
+    top: 50px;
+}
+
+/* 2. position: relative */
+.box1 {
+    position: relative;
+    top: 30px;
+    left: 40px;
+
+    width: 200px;
+    height: 100px;
+    background-color: lightgreen;
+}
+
+/* 3. position: absolute */
+.parent {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    background-color: lightblue;
+}
+
+.child {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    width: 120px;
+    height: 60px;
+    background-color: orange;
+}
+
+/* 4. position: fixed */
+.top-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    background-color: navy;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+}
+
+/* 5. position: sticky */
+.sticky-menu {
+    position: sticky;
+    top: 0;
+
+    background-color: navy;
+    color: white;
+    padding: 20px;
+}
+
+.content {
+    height: 1000px;
+    padding: 20px;
+}

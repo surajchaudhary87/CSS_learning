@@ -18,7 +18,7 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 
 | Day | Topic | Status |
 |---|---|---|
-| Day 01 | CSS Introduction | In Progress |
+| Day 01 | CSS Introduction | Completed |
 | Day 02 | CSS Syntax | Completed |
 | Day 03 | CSS Selectors | Completed |
 | Day 04 | CSS Attributes Selectors | Completed |
@@ -29,7 +29,8 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 | Day 09 | CSS Borders and Border Properties | Completed |
 | Day 10 | CSS Margin and Padding | Completed |
 | Day 11 | CSS Width and Height | Completed |
-| Day 11 | CSS Display Property | Completed |
+| Day 12 | CSS Display Property | Completed |
+| Day 13 | CSS Position Property | Completed |
 
 ## Technologies
 - HTML
