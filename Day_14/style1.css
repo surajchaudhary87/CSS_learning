@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#head1{
+    text-align: center;
+    color: rgb(251, 3, 3);
+    border-bottom: 2px solid black;
+}
+
+.box {
+    width: 150px;
+    height: 100px;
+    position: absolute;
+}
+
+.box1 {
+    background-color: red;
+    left: 20px;
+    top: 20px;
+    z-index: 1;
+}
+
+.box2 {
+    background-color: blue;
+    left: 60px;
+    top: 50px;
+    z-index: 2;
+}
+
+.box3 {
+    background-color: green;
+    left: 100px;
+    top: 80px;
+    z-index: 3;
+}
+

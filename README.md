@@ -31,6 +31,7 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 | Day 11 | CSS Width and Height | Completed |
 | Day 12 | CSS Display Property | Completed |
 | Day 13 | CSS Position Property | Completed |
+| Day 14 | CSS Z-Index Property | Completed |
 
 ## Technologies
 - HTML
