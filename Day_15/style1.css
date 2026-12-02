@@ -18,3 +18,9 @@
 
 
 /* 3. overflow: scroll */
+.box2 {
+    width: 200px;
+    height: 100px;
+    background-color: lightcoral;
+    overflow: scroll;
+}
