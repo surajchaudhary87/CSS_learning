@@ -33,6 +33,7 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 | Day 13 | CSS Position Property | Completed |
 | Day 14 | CSS Z-Index Property | Completed |
 | Day 15 | CSS Overflow Property | Completed |
+| Day 15 | CSS Flexbox Property | Completed |
 
 ## Technologies
 - HTML
