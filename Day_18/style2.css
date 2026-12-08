@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+    width: 400px;
+    background-color: lightgray;
+}
+
+.box {
+    width: 200px;
+    padding: 10px;
+}
+
+.box1 {
+    flex-shrink: 1;
+}
+
+.box2 {
+    flex-shrink: 2;
+}
+
+.box3 {
+    flex-shrink: 0;
+}
