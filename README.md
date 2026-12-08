@@ -35,6 +35,7 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 | Day 15 | CSS Overflow Property | Completed |
 | Day 16 | CSS Flexbox Property | Completed |
 | Day 17 | CSS Flexbox Property 2 | Completed |
+| Day 18 | CSS Flexbox Property 3 | Completed |
 
 ## Technologies
 - HTML
