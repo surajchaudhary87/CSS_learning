@@ -38,6 +38,7 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 | Day 18 | CSS Flexbox Property 3 | Completed |
 | Day 19 | CSS Grid Property | Completed |
 | Day 20 | CSS Grid Property 2 | Completed |
+| Day 21 | CSS Grid Property 3 | Completed |
 
 ## Technologies
 - HTML
