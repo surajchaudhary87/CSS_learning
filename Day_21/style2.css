@@ -10,3 +10,12 @@
     background-color: skyblue;
     padding: 20px;
 }
+
+.container1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 150px;
+
+    place-items: center;
+    gap: 10px;
+}
