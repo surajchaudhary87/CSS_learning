@@ -40,6 +40,7 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 | Day 20 | CSS Grid Property 2 | Completed |
 | Day 21 | CSS Grid Property 3 | Completed |
 | Day 22 | CSS Grid Property 4 | Completed |
+| Day 23 | CSS Grid Property 5 | Completed |
 
 ## Technologies
 - HTML
