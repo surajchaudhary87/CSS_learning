@@ -43,6 +43,7 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 | Day 23 | CSS Grid Property 5 | Completed |
 | Day 24 | CSS Grid Advance Layout | Completed |
 | Day 25 | CSS Grid Revision + Flexbox vs Grid | Completed |
+| Day 26 | CSS Transitions | Completed |
 
 ## Technologies
 - HTML
