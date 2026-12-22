@@ -9,3 +9,17 @@
 .btn:hover {
     background-color: red;
 }
+
+
+.box {
+    background-color: blue;
+    width: 150px;
+    height: 100px;
+
+    transition-property: background-color;
+    transition-duration: 1s;
+}
+
+.box:hover {
+    background-color: orange;
+}
