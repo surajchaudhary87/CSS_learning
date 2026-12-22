@@ -23,3 +23,16 @@
 .box:hover {
     background-color: orange;
 }
+
+.box1 {
+    width: 150px;
+    height: 100px;
+    background-color: blue;
+
+    transition-property: width;
+    transition-duration: 2s;
+}
+
+.box1:hover {
+    width: 300px;
+}
