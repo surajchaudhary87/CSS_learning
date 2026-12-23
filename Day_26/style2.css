@@ -36,3 +36,16 @@
 .box1:hover {
     width: 300px;
 }
+
+.box2 {
+    width: 150px;
+    height: 100px;
+    background-color: blue;
+
+    transition: width 2s;
+    transition-timing-function: ease;
+}
+
+.box2:hover {
+    width: 300px;
+}
