@@ -1,0 +1,7 @@
+.box {
+    width: 150px;
+    height: 100px;
+    background-color: skyblue;
+
+    transform: scaleY(1.5);
+}
