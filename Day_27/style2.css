@@ -13,3 +13,11 @@
 
     transform: rotate(45deg);
 }
+
+.box2 {
+    width: 150px;
+    height: 100px;
+    background-color: green;
+
+    transform: translate(50px, 30px);
+}
