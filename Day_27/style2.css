@@ -38,3 +38,9 @@
     transform-origin: top left;
     transform: rotate(30deg);
 }
+
+.box5 {
+    transform: translateX(30px)
+               rotate(15deg)
+               scale(1.2);
+}
