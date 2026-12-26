@@ -29,3 +29,12 @@
 
     transform: skew(20deg);
 }
+
+.box4 {
+    width: 150px;
+    height: 100px;
+    background-color: skyblue;
+
+    transform-origin: top left;
+    transform: rotate(30deg);
+}
