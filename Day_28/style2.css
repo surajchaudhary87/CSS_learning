@@ -15,3 +15,21 @@
         transform: translateX(200px);
     }
 }
+
+.circle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    animation-name: circleMove;
+    animation-duration: 3s;
+}
+
+@keyframes circleMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(150px);
+    }
+}
