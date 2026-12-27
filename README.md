@@ -45,6 +45,7 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 | Day 25 | CSS Grid Revision + Flexbox vs Grid | Completed |
 | Day 26 | CSS Transitions | Completed |
 | Day 27 | CSS Transitions Transform | Completed |
+| Day 28 | CSS Animations and Keyframes | Completed |
 
 ## Technologies
 - HTML
