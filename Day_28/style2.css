@@ -33,3 +33,22 @@
         transform: translateX(150px);
     }
 }
+
+.duration-box {
+    width: 100px;
+    height: 100px;
+    background: blue;
+
+    animation-name: boxMove;
+    animation-duration: 4s;
+}
+
+@keyframes boxMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
