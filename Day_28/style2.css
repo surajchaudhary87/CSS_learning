@@ -92,3 +92,45 @@
         transform: translateX(200px);
     }
 }
+
+
+.repeat-box {
+    width: 100px;
+    height: 100px;
+    background: purple;
+
+    animation-name: repeatMove;
+    animation-duration: 2s;
+    animation-iteration-count: 3;
+}
+
+@keyframes repeatMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
+
+.direction-box {
+    width: 100px;
+    height: 100px;
+    background: teal;
+
+    animation-name: directionMove;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes directionMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
