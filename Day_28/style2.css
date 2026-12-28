@@ -52,3 +52,43 @@
         transform: translateX(200px);
     }
 }
+
+.speed-box {
+    width: 100px;
+    height: 50px;
+    background: green;
+
+    animation-name: speedMove;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes speedMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
+
+.delay-box {
+    width: 100px;
+    height: 100px;
+    background: red;
+
+    animation-name: delayMove;
+    animation-duration: 4s;
+    animation-delay: 2s;
+}
+
+@keyframes delayMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
