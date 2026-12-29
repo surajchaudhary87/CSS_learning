@@ -154,3 +154,21 @@
         transform: translateX(200px);
     }
 }
+
+.short-box {
+    width: 100px;
+    height: 100px;
+    background: coral;
+
+    animation: shortMove 3s ease-in 1s infinite alternate;
+}
+
+@keyframes shortMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
