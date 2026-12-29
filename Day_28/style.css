@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #0b1f3a, #168aad);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    padding: 30px;
+    color: white;
+}
+
+.content {
+    animation: fadeIn 2s ease;
+}
+
+.content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    margin-bottom: 20px;
+}
+
+.content button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    background: #00c8ff;
+    color: #0b1f3a;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.travel-card {
+    width: 250px;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 15px;
+    background: white;
+    color: #0b1f3a;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+    animation: floatCard 3s ease-in-out infinite alternate;
+}
+
+.travel-card h2 {
+    margin-bottom: 10px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatCard {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-20px);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        gap: 35px;
+        text-align: center;
+    }
+
+    .content h1 {
+        font-size: 30px;
+    }
+}
+
+/* Accessibility: reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+    .content,
+    .travel-card {
+        animation: none;
+    }
+}
