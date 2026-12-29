@@ -134,3 +134,23 @@
         transform: translateX(200px);
     }
 }
+
+.fill-box {
+    width: 100px;
+    height: 100px;
+    background: orange;
+
+    animation-name: fillMove;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes fillMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
