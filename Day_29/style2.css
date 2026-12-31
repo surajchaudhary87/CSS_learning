@@ -1,0 +1,4 @@
+.blur-img {
+    width: 300px;
+    filter: blur(2px);
+}

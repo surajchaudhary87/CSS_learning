@@ -46,6 +46,7 @@ This repository contains my daily CSS learning notes, examples, and practice cod
 | Day 26 | CSS Transitions | Completed |
 | Day 27 | CSS Transitions Transform | Completed |
 | Day 28 | CSS Animations and Keyframes | Completed |
+| Day 29 | CSS Filters | Completed |
 
 ## Technologies
 - HTML
