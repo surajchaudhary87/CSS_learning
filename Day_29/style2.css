@@ -1,4 +1,11 @@
-.blur-img {
+/*.blur-img {
     width: 300px;
     filter: blur(2px);
+}*/
+
+/* bright-img */
+.blur-img {
+    width: 300px;
+    filter: brightness(150%);
 }
+
