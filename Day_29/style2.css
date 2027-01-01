@@ -13,3 +13,8 @@
     width: 300px;
     filter: contrast(150%);
 }
+
+.gray-img {
+    width: 300px;
+    filter: grayscale(100%);
+}
