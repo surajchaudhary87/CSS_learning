@@ -18,3 +18,8 @@
     width: 300px;
     filter: grayscale(100%);
 }
+
+.sepia-img {
+    width: 300px;
+    filter: sepia(100%);
+}
