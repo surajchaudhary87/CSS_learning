@@ -9,3 +9,7 @@
     filter: brightness(150%);
 }
 
+.contrast-img {
+    width: 300px;
+    filter: contrast(150%);
+}
