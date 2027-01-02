@@ -38,3 +38,22 @@
     width: 300px;
     filter: opacity(50%);
 }
+
+.shadow-img {
+    width: 200px;
+    filter: drop-shadow(5px 5px 8px gray);
+}
+
+.multi-img {
+    width: 300px;
+
+    filter: 
+        brightness(120%)
+        contrast(130%)
+        saturate(150%);
+}
+
+.normal-img {
+    width: 300px;
+    filter: none;
+}
