@@ -23,3 +23,18 @@
     width: 300px;
     filter: sepia(100%);
 }
+
+.saturate-img {
+    width: 300px;
+    filter: saturate(200%);
+}
+
+.invert-img {
+    width: 300px;
+    filter: invert(100%);
+}
+
+.opacity-img {
+    width: 300px;
+    filter: opacity(50%);
+}
